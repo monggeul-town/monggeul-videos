@@ -3,11 +3,11 @@
   "recentShifts": [],
   "kind": "relay",
   "runId": "49127821743-1",
-  "mode": "run",
-  "wait": true,
-  "reason": "normal",
-  "startedAt": "2026-12-13T15:28:01Z",
-  "endedAt": "2026-12-13T15:28:11Z",
+  "mode": "safety-relay",
+  "wait": false,
+  "reason": "safety-nowork",
+  "startedAt": "2026-12-13T15:28:13Z",
+  "endedAt": "2026-12-13T15:28:18Z",
   "error": "",
   "dispatched": false,
   "delaySec": 0,
@@ -18,5 +18,5 @@
   "alert": false,
   "runUrl": "https://github.com/monggeul-town/monggeul-videos/actions/runs/49127821743",
   "mock": false,
-  "updatedAt": "2026-12-13T15:28:11Z"
+  "updatedAt": "2026-12-13T15:28:18Z"
 }
